@@ -1,0 +1,565 @@
+{
+  "exportTime": "2025-08-28T06:03:28.972Z",
+  "appId": "jgtT3GyCqPeWTIDfNKaNsLyO-gzGzoHsz",
+  "masterKey": "Gb90nk1jivZby9yxxl023fPN",
+  "serverURL": "jgtT3GyCqPeWTIDfNKaNsLyO.lc-cn-n1-shared.com",
+  "classes": {
+    "_Conversation": {
+      "className": "_Conversation",
+      "recordCount": 0,
+      "fields": {},
+      "sampleData": null
+    },
+    "_File": {
+      "className": "_File",
+      "recordCount": 0,
+      "fields": {},
+      "sampleData": null
+    },
+    "_Followee": {
+      "className": "_Followee",
+      "recordCount": 0,
+      "fields": {},
+      "sampleData": null
+    },
+    "_Follower": {
+      "className": "_Follower",
+      "recordCount": 0,
+      "fields": {},
+      "sampleData": null
+    },
+    "_FriendshipRequest": {
+      "className": "_FriendshipRequest",
+      "recordCount": 0,
+      "fields": {},
+      "sampleData": null
+    },
+    "_Installation": {
+      "className": "_Installation",
+      "recordCount": 0,
+      "fields": {},
+      "sampleData": null
+    },
+    "_Role": {
+      "className": "_Role",
+      "recordCount": 0,
+      "fields": {},
+      "sampleData": null
+    },
+    "_User": {
+      "className": "_User",
+      "recordCount": 5,
+      "fields": {
+        "updatedAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "objectId": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "city": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "username": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "shortId": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "createdAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "nickName": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "openid": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "gender": {
+          "type": "number",
+          "description": "数据字段"
+        },
+        "province": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "avatarUrl": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "country": {
+          "type": "string",
+          "description": "数据字段"
+        }
+      },
+      "sampleData": {
+        "updatedAt": "2025-08-24T14:21:45.811Z",
+        "objectId": "68ab1ff99d67ec3689097640",
+        "city": "",
+        "username": "wx_mock_openid_1756045306078",
+        "shortId": "jzsbwu",
+        "createdAt": "2025-08-24T14:21:45.811Z",
+        "nickName": "微信用户",
+        "openid": "mock_openid_1756045306078",
+        "gender": 0,
+        "province": "",
+        "avatarUrl": "https://thirdwx.qlogo.cn/mmopen/vi_32/POgEwh4mIHO4nibH0KlMECNjjGxQUq24ZEaGT4poC6icRiccVGKSyXwibcPq4BWmiaIGuG1icwxaQX6grC9VemZoJ8rg/132",
+        "country": ""
+      }
+    },
+    "EmotionRecord": {
+      "className": "EmotionRecord",
+      "recordCount": 2,
+      "fields": {
+        "updatedAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "recordDate": {
+          "type": "pointer",
+          "targetClass": "Unknown",
+          "description": "关联对象"
+        },
+        "objectId": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "emotion": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "createdAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "intensity": {
+          "type": "number",
+          "description": "数据字段"
+        },
+        "note": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "relatedMealIds": {
+          "type": "array",
+          "description": "数组类型"
+        },
+        "emotionEmoji": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "userProfile": {
+          "type": "pointer",
+          "targetClass": "UserProfile",
+          "description": "关联对象"
+        },
+        "emotionName": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "user": {
+          "type": "pointer",
+          "targetClass": "_User",
+          "description": "关联对象"
+        }
+      },
+      "sampleData": {
+        "updatedAt": "2025-08-26T04:36:26.886Z",
+        "recordDate": {
+          "__type": "Date",
+          "iso": "2025-08-26T04:36:27.580Z"
+        },
+        "objectId": "68ad39ca03c88b65d7e7be21",
+        "emotion": "happy",
+        "createdAt": "2025-08-26T04:36:26.886Z",
+        "intensity": 8,
+        "note": "",
+        "relatedMealIds": [],
+        "emotionEmoji": "😊",
+        "userProfile": {
+          "__type": "Pointer",
+          "className": "UserProfile",
+          "objectId": "68ad354eeb5f221d6f04fd76"
+        },
+        "emotionName": "开心",
+        "user": {
+          "__type": "Pointer",
+          "className": "_User",
+          "objectId": "68ad351b90ed2201c4743bf8"
+        }
+      }
+    },
+    "ForumPost": {
+      "className": "ForumPost",
+      "recordCount": 5,
+      "fields": {
+        "likeCount": {
+          "type": "number",
+          "description": "数据字段"
+        },
+        "category": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "updatedAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "content": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "images": {
+          "type": "array",
+          "description": "数组类型"
+        },
+        "objectId": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "createdAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "author": {
+          "type": "pointer",
+          "targetClass": "UserProfile",
+          "description": "关联对象"
+        },
+        "commentCount": {
+          "type": "number",
+          "description": "数据字段"
+        }
+      },
+      "sampleData": {
+        "likeCount": 0,
+        "category": "美食",
+        "updatedAt": "2025-08-26T04:37:24.337Z",
+        "content": "666",
+        "images": [
+          "http://lc-jgtT3GyC.cn-n1.lcfile.com/G30sYWDNJRM2W4wo6K97SR78NS9X0NXq/forum_image.jpg"
+        ],
+        "objectId": "68ad3a04eb5f221d6f050c5f",
+        "createdAt": "2025-08-26T04:37:24.337Z",
+        "author": {
+          "__type": "Pointer",
+          "className": "UserProfile",
+          "objectId": "68ad354eeb5f221d6f04fd76"
+        },
+        "commentCount": 0
+      }
+    },
+    "HealthCheckin": {
+      "className": "HealthCheckin",
+      "recordCount": 5,
+      "fields": {
+        "updatedAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "healthScore": {
+          "type": "number",
+          "description": "数据字段"
+        },
+        "objectId": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "createdAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "nextmealAdvice": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "checkedIn": {
+          "type": "boolean",
+          "description": "数据字段"
+        },
+        "analysis": {
+          "type": "object",
+          "description": "数据字段"
+        },
+        "suggestions": {
+          "type": "array",
+          "description": "数组类型"
+        },
+        "canCheckIn": {
+          "type": "boolean",
+          "description": "数据字段"
+        },
+        "userProfile": {
+          "type": "pointer",
+          "targetClass": "UserProfile",
+          "description": "关联对象"
+        },
+        "personalizedAdvice": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "mealRecord": {
+          "type": "pointer",
+          "targetClass": "MealRecord",
+          "description": "关联对象"
+        },
+        "user": {
+          "type": "pointer",
+          "targetClass": "_User",
+          "description": "关联对象"
+        }
+      },
+      "sampleData": {
+        "updatedAt": "2025-08-25T03:51:55.599Z",
+        "healthScore": 85,
+        "objectId": "68abdddb90ed2201c46f609c",
+        "createdAt": "2025-08-25T03:51:55.599Z",
+        "nextmealAdvice": "下一餐建议选择温补脾胃的食材，如小米山药粥配蒸蛋，既能健脾胃又能补益气血，适合您的体质调养。",
+        "checkedIn": true,
+        "analysis": {
+          "nutrition_balance": "营养搭配较为均衡，蛋白质、碳水化合物、维生素搭配合理。从中医角度看，食材性味平和，温热性食物与寒凉食材搭配得当，符合\"药食同源\"的理念。",
+          "calorie_assessment": "热量摄入适中，约480-580大卡，符合您年龄25岁的基础代谢需求。从中医角度，食量适中有助于保养脾胃。",
+          "ingredient_quality": "食材新鲜，烹调方式健康，多采用蒸、煮等\"性平\"烹饪法，保留了食物的天然营养与药性，避免了燥热之害。",
+          "portion_size": "分量适宜，遵循\"七分饱\"的养生原则，不会增加脾胃负担，有利于气血生化。"
+        },
+        "suggestions": [
+          "建议增加绿叶蔬菜如菠菜、芹菜等，性味甘凉，有助清热解毒、养血滋阴",
+          "可适当添加温性调料如生姜、陈皮，有助温中散寒、理气健脾"
+        ],
+        "canCheckIn": true,
+        "userProfile": {
+          "__type": "Pointer",
+          "className": "UserProfile",
+          "objectId": "68abafa29d67ec36890b0b18"
+        },
+        "personalizedAdvice": "根据您\"体质正常\"的体质特点，建议多食用性温的食物如红枣、桂圆、山药等健脾益气之品，少食寒凉生冷，以养护脾胃元气。",
+        "mealRecord": {
+          "__type": "Pointer",
+          "className": "MealRecord",
+          "objectId": "68abddd849adb47c413a8a8e"
+        },
+        "user": {
+          "__type": "Pointer",
+          "className": "_User",
+          "objectId": "68abaf6a49adb47c4139c97c"
+        }
+      }
+    },
+    "MealRecord": {
+      "className": "MealRecord",
+      "recordCount": 5,
+      "fields": {
+        "mealTime": {
+          "type": "pointer",
+          "targetClass": "Unknown",
+          "description": "关联对象"
+        },
+        "updatedAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "calories": {
+          "type": "number",
+          "description": "数据字段"
+        },
+        "objectId": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "createdAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "analysis": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "image": {
+          "type": "pointer",
+          "targetClass": "Unknown",
+          "description": "关联对象"
+        },
+        "user": {
+          "type": "pointer",
+          "targetClass": "UserProfile",
+          "description": "关联对象"
+        }
+      },
+      "sampleData": {
+        "mealTime": {
+          "__type": "Date",
+          "iso": "2025-08-25T01:07:02.264Z"
+        },
+        "updatedAt": "2025-08-25T01:07:00.423Z",
+        "calories": 380,
+        "objectId": "68abb734a2e7070c576f9a31",
+        "createdAt": "2025-08-25T01:07:00.423Z",
+        "analysis": "营养丰富的一餐！建议搭配适量的水果，补充维生素C。",
+        "image": {
+          "mime_type": "image/jpeg",
+          "updatedAt": "2025-08-27T08:23:14.222Z",
+          "key": "zVnew2TrrKd5UVCGnFpGiTbga6VgXAdD/meal_image.jpg",
+          "name": "meal_image.jpg",
+          "objectId": "68abb73403c88b65d7e14a8d",
+          "createdAt": "2025-08-25T01:07:00.159Z",
+          "__type": "File",
+          "url": "http://lc-jgtT3GyC.cn-n1.lcfile.com/zVnew2TrrKd5UVCGnFpGiTbga6VgXAdD/meal_image.jpg",
+          "provider": "qiniu",
+          "metaData": {
+            "owner": "68abaf6a49adb47c4139c97c"
+          },
+          "bucket": "jgtT3GyC",
+          "censorResult": "passed"
+        },
+        "user": {
+          "__type": "Pointer",
+          "className": "UserProfile",
+          "objectId": "68abafa29d67ec36890b0b18"
+        }
+      }
+    },
+    "UserProfile": {
+      "className": "UserProfile",
+      "recordCount": 5,
+      "fields": {
+        "updatedAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "age": {
+          "type": "number",
+          "description": "数据字段"
+        },
+        "healthcondition": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "objectId": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "nickname": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "createdAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "foodtemperature": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "meatandvegetable": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "weight": {
+          "type": "number",
+          "description": "数据字段"
+        },
+        "bmi": {
+          "type": "number",
+          "description": "数据字段"
+        },
+        "gender": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "spicefood": {
+          "type": "string",
+          "description": "数据字段"
+        },
+        "user": {
+          "type": "pointer",
+          "targetClass": "_User",
+          "description": "关联对象"
+        },
+        "height": {
+          "type": "number",
+          "description": "数据字段"
+        },
+        "sweetfood": {
+          "type": "string",
+          "description": "数据字段"
+        }
+      },
+      "sampleData": {
+        "updatedAt": "2025-08-24T14:22:56.030Z",
+        "age": 20,
+        "healthcondition": "健康状况良好",
+        "objectId": "68ab2040a2e7070c576e7dba",
+        "nickname": "Athose",
+        "createdAt": "2025-08-24T14:22:56.030Z",
+        "foodtemperature": "温食适宜",
+        "meatandvegetable": "荤素均衡",
+        "weight": 65,
+        "bmi": 19,
+        "gender": "男",
+        "spicefood": "不能吃辣",
+        "user": {
+          "__type": "Pointer",
+          "className": "_User",
+          "objectId": "68ab1ff99d67ec3689097640"
+        },
+        "height": 185,
+        "sweetfood": "偶尔吃甜食"
+      }
+    },
+    "WeeklyChallenge": {
+      "className": "WeeklyChallenge",
+      "recordCount": 5,
+      "fields": {
+        "updatedAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "successRate": {
+          "type": "number",
+          "description": "数据字段"
+        },
+        "createdAt": {
+          "type": "system",
+          "description": "系统字段"
+        },
+        "targetMeals": {
+          "type": "number",
+          "description": "数据字段"
+        },
+        "completeMeals": {
+          "type": "number",
+          "description": "数据字段"
+        },
+        "user": {
+          "type": "pointer",
+          "targetClass": "_User",
+          "description": "关联对象"
+        },
+        "objectId": {
+          "type": "system",
+          "description": "系统字段"
+        }
+      },
+      "sampleData": {
+        "updatedAt": "2025-08-26T02:15:07.078Z",
+        "successRate": 62,
+        "createdAt": "2025-08-25T03:51:18.401Z",
+        "targetMeals": 21,
+        "completeMeals": 13,
+        "user": {
+          "__type": "Pointer",
+          "className": "_User",
+          "objectId": "68abaf6a49adb47c4139c97c"
+        },
+        "objectId": "68abddb69d67ec36890bcee2"
+      }
+    }
+  }
+}

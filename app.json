@@ -1,0 +1,40 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/auth-login/auth-login",
+    "pages/auth-register/auth-register",
+    "pages/forum/forum",
+    "pages/message/message",
+    "pages/post/post",
+    "pages/post-detail/post-detail",
+    "pages/my-favorites/my-favorites",
+    "pages/profile/profile"
+  ],
+  "entryPagePath": "pages/home/home",
+  "window": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "心味斋",
+    "navigationBarBackgroundColor": "#0b4b3f",
+    "backgroundColor": "#f5f3ec"
+  },
+  "tabBar": {
+    "color": "#7A7E83",
+    "selectedColor": "#0b4b3f",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/forum/forum",
+        "text": "论坛"
+      }
+    ]
+  },
+  "style": "v2",
+  "componentFramework": "glass-easel",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

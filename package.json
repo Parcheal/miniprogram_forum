@@ -1,0 +1,23 @@
+{
+  "name": "chinese-medical-eating-program",
+  "version": "1.0.0",
+  "description": "中医饮食小程序",
+  "main": "app.js",
+  "scripts": {
+    "check-schema": "node scripts/checkLeanCloudSchema.js",
+    "create-tables": "node scripts/createTables.js",
+    "export-schema": "node scripts/exportLeanCloudSchema.js",
+    "test": "node scripts/testDataGenerator.js"
+  },
+  "dependencies": {
+    "leancloud-storage": "^4.15.2"
+  },
+  "keywords": [
+    "wechat",
+    "miniprogram",
+    "leancloud",
+    "chinese-medical"
+  ],
+  "author": "",
+  "license": "MIT"
+}
